@@ -50,3 +50,5 @@ The widget for Favourites lists 20 items from your favourites collection and mus
 
 The Addons widget instead lists your 5 favourite addons specified in skin settings. Go in Settings -> Skin Settings -> Home -> Set "Add-ons" to Yes. Click on each of the "Add-on X" item to select your favourite addon to be added as widget for the add-ons home menu item.
 
+### Custom action
+The "Custom action" button provides an alternative way to set the action of your shortcut in case the action is not listed in the "Choose shortcut" button selection. You can manually edit the associated action, but you need to know what you are doing! Here a good starting point: [List of built-in fuctions](http://kodi.wiki/view/List_of_built-in_functions).
