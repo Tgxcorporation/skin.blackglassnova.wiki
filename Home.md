@@ -10,7 +10,7 @@ You can find it Settings -> Skin Settings -> Home -> Customize menu items and wi
 
 It may seems a little overwhelming at first, but it's indeed rather simple.
 
-### New Basic Item
+#### New Basic Item
 Let's make an example with the Youtube addon (you have to install it from the add-on browser):
 
 - Click on "Add" to add a new item in the home menu. You can see a new item with Label set to "None", Action set to "Noop" and background and thumbnail set to "Default". This item is empty and will not produce anything in the home menu if you leave it like this.
@@ -23,7 +23,7 @@ Let's make an example with the Youtube addon (you have to install it from the ad
 
 That's all for a basic configuration.
 
-### Advanced Custom Item
+#### Advanced Custom Item
 You can now customize the Youtube shortcut deeper. This is optional:
 
 - Return in the home menu editor and scroll the home menu to the youtube item you created before.
@@ -39,7 +39,7 @@ You can now customize the Youtube shortcut deeper. This is optional:
 - Exit the Settings screen.
 - You have the firt item in the home menu called "My Videos on Youtube" with a customized icon and background and a submenu with one item. If you click on the submenu item, you will see your smart playlist.
 
-### Widgets
+#### Widgets
 Widgets are placed above the main menu item and provide info about the recently added items in your library and more. Widgets must be enabled in skin settings for them to work: Settings -> Skin Settings -> Home -> Set "Enable Home shelf" to Yes.
  
 Available widget types are: Favourites, Add-ons, Movies, Concerts, Clips, TvShows and Music.
@@ -50,10 +50,10 @@ The widget for Favourites lists 20 items from your favourites collection and mus
 
 The Addons widget instead lists your 5 favourite addons specified in skin settings. Go in Settings -> Skin Settings -> Home -> Set "Add-ons" to Yes. Click on each of the "Add-on X" item to select your favourite addon to be added as widget for the add-ons home menu item.
 
-### Custom action
+#### Custom action
 The "Custom action" button provides an alternative way to set the action of your shortcut in case the action is not listed in the "Choose shortcut" button selection. You can manually edit the associated action, but you need to know what you are doing! Here a good starting point: [List of built-in fuctions](http://kodi.wiki/view/List_of_built-in_functions).
 
-### Reset the home menu
+#### Reset the home menu
 Go in Settings -> Skin Settings -> General.
 
 The last 2 options are useful to reset the skin settings to default values.
@@ -66,3 +66,9 @@ If the "Reset Home Menu ONLY to default values" button does not work and the hom
 - Enter the "addon_data" folder.
 - Delete the "script.skinshortcuts" folder.
 - Start Kodi and the menu will get rebuilt to the default layout.
+
+
+#### File sources troubleshooting
+In some circumstances, customizing backgrounds or thumbnails could be apparently impossible because you cannot browse to the folder containing your favourite pictures. This can be fixed using the Kodi File Manager. 
+
+The File Manager is located in the Settings submenu. Enter the File Manager to add all the folders holding your favourite pictures as "Sources". Press the "Add source" command and in the following dialog you can browse to the favourite folder. Once you have defined the folders for your pictures, you are ready to customize the backgrounds and thumnnails of your home menu items.
