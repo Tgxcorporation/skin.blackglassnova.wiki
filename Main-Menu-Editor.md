@@ -72,5 +72,5 @@ You can choose among different types of background.
 
 - **Single Image**. This will select a single picture. The most common situation.
 - **Multi Image**. This will select a folder containing a collection of pictures. The skin will display different pictures as background cycling them randomly.
-- **Random Movie/TvShow/Video/Music Fanart**. If you select one of these options, the skin will display random fanarts picked your corresponding library. Your library should be correctly populated for these options to work.
-- **Actual Weather Condition**. This will display as background the picture corresponding the actual weather condition you are having at the moment. You have to configure your weather settings correctly for this option to work.
+- **Random Movie/TvShow/Video/Music Fanart**. If you select one of these options, the skin will display random fanarts picked from your corresponding library. Your library should be correctly populated for these options to work.
+- **Actual Weather Condition**. This will display the picture corresponding the actual weather condition of the moment. You have to configure your weather settings correctly for this option to work.
