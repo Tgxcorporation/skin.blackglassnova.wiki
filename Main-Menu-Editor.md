@@ -39,11 +39,11 @@ Widgets are placed above the main menu item and provide info about the recently 
  
 Available widget types are: Favourites, Add-ons, Movies, Concerts, Clips, TvShows and Music.
 
-Movies, Concerts, Clips, TvShows and Music widgets are based on the [script.skinwidgets](http://kodi.wiki/view/Add-on:Skin_Widgets) addon. They provide quick launch list for the last 20 recently added items, recommended/recently viewed items, random items from your library. This kind of widgets can be customized in Skin settings: Settings -> Skin Settings -> Home -> Configure shelf items.
+**Movies, Concerts, Clips, TvShows and Music widgets** are based on the [script.skinwidgets](http://kodi.wiki/view/Add-on:Skin_Widgets) addon. They provide quick launch list for the last 20 recently added items, recommended/recently viewed items, random items from your library. This kind of widgets can be customized in Skin settings: Settings -> Skin Settings -> Home -> Configure shelf items.
 
-The widget for Favourites lists 20 items from your favourites collection and must be enabled in skin settings: Go in Settings -> Skin Settings -> Home -> Set "Favourites" to Yes.
+The **widget for Favourites** lists 20 items from your favourites collection and must be enabled in skin settings: Go in Settings -> Skin Settings -> Home -> Set "Favourites" to Yes.
 
-The Addons widget instead lists your 5 favourite addons specified in skin settings. Go in Settings -> Skin Settings -> Home -> Set "Add-ons" to Yes. Click on each of the "Add-on X" item to select your favourite addon to be added as widget for the add-ons home menu item.
+The **Addons widget** instead lists your 5 favourite addons specified in skin settings. Go in Settings -> Skin Settings -> Home -> Set "Add-ons" to Yes. Click on each of the "Add-on X" item to select your favourite addon to be added as widget for the add-ons home menu item.
 
 #### Custom action
 The "Custom action" button provides an alternative way to set the action of your shortcut in case the action is not listed in the "Choose shortcut" button selection. You can manually edit the associated action, but you need to know what you are doing! Here a good starting point: [List of built-in fuctions](http://kodi.wiki/view/List_of_built-in_functions).
