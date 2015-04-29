@@ -68,6 +68,7 @@ If the "Reset Home Menu ONLY to default values" button does not work and the hom
 - Start Kodi and the menu will get rebuilt to the default layout.
 
 
+
 #### File sources troubleshooting
 In some circumstances, customizing backgrounds or thumbnails could be apparently impossible because you cannot browse to the folder containing your favourite pictures. This can be fixed using the Kodi File Manager. 
 
