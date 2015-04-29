@@ -55,6 +55,7 @@ The "Custom action" button provides an alternative way to set the action of your
 
 ### Reset the home menu
 The "Reset shortcuts" button resets the home menu to the default layout provided by the skin when installed for the first time.
+
 If the "Reset shortcuts" button does not work and the home menu keeps working erratically, you can "hard reset" the script.skinshortcuts addon:
 - Exit Kodi.
 - Locate your "userdata" folder: http://kodi.wiki/view/Userdata
