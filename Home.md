@@ -59,6 +59,6 @@ The "Reset shortcuts" button resets the home menu to the default layout provided
 If the "Reset shortcuts" button does not work and the home menu keeps working erratically, you can "hard reset" the script.skinshortcuts addon:
 - Exit Kodi.
 - Locate your "userdata" folder: http://kodi.wiki/view/Userdata
-- Enter the "addon_data" folder
+- Enter the "addon_data" folder.
 - Delete the "script.skinshortcuts" folder.
 - Start Kodi and the menu will get rebuilt to the default layout.
