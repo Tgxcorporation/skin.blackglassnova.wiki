@@ -1,5 +1,5 @@
 The main menu editor is based on the [script.skinshortcuts](http://kodi.wiki/view/Add-on:Skin_Shortcuts) addon.
-You can find it Settings -> Skin Settings -> Home -> Customize menu items and widgets.
+You can find it in Settings -> Skin Settings -> Home -> Customize menu items and widgets.
 
 ![](http://i.imgur.com/b4O0ye4.jpg)
 
@@ -8,9 +8,9 @@ It may seems a little overwhelming at first, but it's indeed rather simple.
 #### New Basic Item
 Let's make an example with the Youtube addon (you have to install it from the add-on browser):
 
-- Click on "Add" to add a new item in the home menu. You can see a new item with Label set to "None", Action set to "Noop" and background and thumbnail set to "Default". This item is empty and will not produce anything in the home menu if you leave it like this.
+- Click on "Add" to create a new item in the home menu. You can see a new item with Label set to "None", Action set to "Noop" and background and thumbnail set to "Default". This item is empty and will not produce anything in the home menu if you leave it like this.
 - Let's make the item call the Youtube addon. Click the "Choose shortcut" button -> Select the "Add-on" item in the list -> Select the YouTube entry in the list -> Select the first entry in the list "Create shortcut to here".
-- Now the custom home item has changed Label, icon with the Youtube logo, and action with "ActivateWindow(......)". You do not need nothing more.
+- Now the custom home item has changed Label, icon with the Youtube logo, and action with "ActivateWindow(......)". You do not need anything more.
 - Exit the Home Menu editor by pressing "Esc" or "Back" on the remote.
 - Exit Skin settings by pressing "Esc" or "Back" on the remote.
 - You should see at the top a progress dialog telling that Kodi is building the menu.
@@ -35,7 +35,7 @@ You can now customize the Youtube shortcut deeper. This is optional:
 - You have the firt item in the home menu called "My Videos on Youtube" with a customized icon and background and a submenu with one item. If you click on the submenu item, you will see your smart playlist.
 
 #### Widgets
-Widgets are placed above the main menu item and provide info about the recently added items in your library and more. Widgets must be enabled in skin settings for them to work: Settings -> Skin Settings -> Home -> Set "Enable Home shelf" to Yes.
+Widgets are placed above the main menu items and provide info about the recently added items in your library and more. Widgets must be enabled in skin settings for them to work: Settings -> Skin Settings -> Home -> Set "Enable Home shelf" to Yes.
  
 Available widget types are: Favourites, Add-ons, Movies, Concerts, Clips, TvShows and Music.
 
