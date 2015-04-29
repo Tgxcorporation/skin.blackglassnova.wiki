@@ -38,3 +38,11 @@ You can now customize the Youtube shortcut deeper. This is optional:
 - You should see at the top a progress dialog telling that Kodi is building the shortcuts.
 - Exit the Settings screen.
 - You have the firt item in the home menu called "My Videos on Youtube" with a customized icon and background and a submenu with one item. If you click on the submenu item, you will see your smart playlist.
+
+### Widgets
+Widgets are placed above the main menu item and provide info about the recently added items in your library and more. Widgets must be enabled in skin settings for them to work: Settings -> Skin Settings -> Home -> Set "Enable Home shelf" to Yes. 
+Available widget types are: Favourites, Add-ons, Movies, Concerts, Clips, TvShows and Music.
+Movies, Concerts, Clips, TvShows and Music widgets are based on the [script.skinwidgets](http://kodi.wiki/view/Add-on:Skin_Widgets) addon. They provide quick launch list for the last 20 recently added items, recommended/recently viewed items, random items from your library. These kind of widgets can be customized in Skin settings: Settings -> Skin Settings -> Home -> Configure shelf items.
+The widget for Favourites lists 20 items from your favourites collection and must be enabled in skin settings: Go in Settings -> Skin Settings -> Home -> Set "Favourites" to Yes.
+The Addons widget instead lists your 5 favourite addons specified in skin settings. Go in Settings -> Skin Settings -> Home -> Set "Add-ons" to Yes. Click on each of the "Add-on X" item to select your favourite addon to be added as widget for the add-ons home menu item.
+
