@@ -1,5 +1,3 @@
-## Main Menu Editor
-
 The main menu editor is based on the [script.skinshortcuts](http://kodi.wiki/view/Add-on:Skin_Shortcuts) addon.
 You can find it Settings -> Skin Settings -> Home -> Customize menu items and widgets.
 
