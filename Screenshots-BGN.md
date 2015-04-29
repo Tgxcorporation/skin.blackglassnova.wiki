@@ -1,7 +1,10 @@
 ### Black Glass Nova Mode
 
 #### Horizontal Home:
-![](http://i.imgur.com/zJsh2uy.jpg)
+![](http://i.imgur.com/bNT9T4C.jpg)
+
+#### Home Shelf:
+![](http://i.imgur.com/FA8FxwZ.jpg)
 
 #### Vertical Home:
 ![](http://i.imgur.com/16sigum.jpg)
