@@ -10,6 +10,7 @@ You can find it Settings -> Skin Settings -> Home -> Customize menu items and wi
 
 It may seems a little overwhelming at first, but it's indeed rather simple.
 
+**Example**
 Let's make an example with the Youtube addon (you have to install it from the add-on browser):
 
 - Click on "Add" to add a new item in the home menu. You can see a new item with Label set to "None", Action set to "Noop" and background and thumbnail set to "Default". This item is empty and will not produce anything in the home menu if you leave it like this.
