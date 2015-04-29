@@ -1,10 +1,10 @@
 ### Black Glass Mode
 
 #### Horizontal Home:
-![](http://i.imgur.com/bNT9T4C.jpg)
+![](http://i.imgur.com/NxPPyDE.jpg)
 
 #### Home Shelf:
-![](http://i.imgur.com/FA8FxwZ.jpg)
+![](http://i.imgur.com/6qHo76T.jpg)
 
 #### Vertical Home:
 ![](http://i.imgur.com/o15iHJO.jpg)
