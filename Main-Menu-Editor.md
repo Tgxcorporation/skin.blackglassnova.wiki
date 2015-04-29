@@ -62,9 +62,15 @@ If the "Reset Home Menu ONLY to default values" button does not work and the hom
 - Delete the "script.skinshortcuts" folder.
 - Start Kodi and the menu will get rebuilt to the default layout.
 
-
-
 #### File sources troubleshooting
 In some circumstances, customizing backgrounds or thumbnails could be apparently impossible because you cannot browse to the folder containing your favourite pictures. This can be fixed using the Kodi File Manager. 
 
 The File Manager is located in the Settings submenu. Enter the File Manager to add all the folders holding your favourite pictures as "Sources". Press the "Add source" command and in the following dialog you can browse to the favourite folder. Once you have defined the folders for your pictures, you are ready to customize the backgrounds and thumnnails of your home menu items.
+
+#### Background selection
+You can choose among different types of background. 
+
+- Single Image. This will select a single picture. The most common situation.
+- Multi Image. This will select a folder containing a collection of pictures. The skin will display different pictures as background cycling them randomly.
+- Random Movie/TvShow/Video/Music Fanart. If you select one of these options, the skin will display random fanarts picked your corresponding library. Your library should be correctly populated for these options to work.
+- Actual Weather Condition. This will display as background the picture corresponding the actual weather condition you are having at the moment. You have to configure your weather settings correctly for this option to work.
