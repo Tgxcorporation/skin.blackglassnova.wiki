@@ -1,6 +1,3 @@
-# Black Glass Nova skin for Kodi
-This wiki is intended as a collection of faqs.
-
 ## Main Menu Editor
 
 The main menu editor is based on the [script.skinshortcuts](http://kodi.wiki/view/Add-on:Skin_Shortcuts) addon.
