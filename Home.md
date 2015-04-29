@@ -43,6 +43,7 @@ You can now customize the Youtube shortcut deeper. This is optional:
 Widgets are placed above the main menu item and provide info about the recently added items in your library and more. Widgets must be enabled in skin settings for them to work: Settings -> Skin Settings -> Home -> Set "Enable Home shelf" to Yes.
  
 Available widget types are: Favourites, Add-ons, Movies, Concerts, Clips, TvShows and Music.
+
 Movies, Concerts, Clips, TvShows and Music widgets are based on the [script.skinwidgets](http://kodi.wiki/view/Add-on:Skin_Widgets) addon. They provide quick launch list for the last 20 recently added items, recommended/recently viewed items, random items from your library. This kind of widgets can be customized in Skin settings: Settings -> Skin Settings -> Home -> Configure shelf items.
 
 The widget for Favourites lists 20 items from your favourites collection and must be enabled in skin settings: Go in Settings -> Skin Settings -> Home -> Set "Favourites" to Yes.
