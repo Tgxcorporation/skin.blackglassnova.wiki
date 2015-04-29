@@ -52,3 +52,12 @@ The Addons widget instead lists your 5 favourite addons specified in skin settin
 
 ### Custom action
 The "Custom action" button provides an alternative way to set the action of your shortcut in case the action is not listed in the "Choose shortcut" button selection. You can manually edit the associated action, but you need to know what you are doing! Here a good starting point: [List of built-in fuctions](http://kodi.wiki/view/List_of_built-in_functions).
+
+### Reset the home menu
+The "Reset shortcuts" button resets the home menu to the default layout provided by the skin when installed for the first time.
+If the "Reset shortcuts" button does not work and the home menu keeps working erratically, you can "hard reset" the script.skinshortcuts addon:
+- Exit Kodi.
+- Locate your "userdata" folder: http://kodi.wiki/view/Userdata
+- Enter the "addon_data" folder
+- Delete the "script.skinshortcuts" folder.
+- Start Kodi and the menu will get rebuilt to the default layout.
