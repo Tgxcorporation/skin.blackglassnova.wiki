@@ -1,7 +1,7 @@
 # Black Glass Nova skin for Kodi
 This wiki is intended as a collection of faqs.
 
-### Main Menu Editor
+## Main Menu Editor
 
 The main menu editor is based on the [script.skinshortcuts](http://kodi.wiki/view/Add-on:Skin_Shortcuts) addon.
 You can find it Settings -> Skin Settings -> Home -> Customize menu items and widgets.
@@ -10,7 +10,7 @@ You can find it Settings -> Skin Settings -> Home -> Customize menu items and wi
 
 It may seems a little overwhelming at first, but it's indeed rather simple.
 
-**Example**
+### New Basic Item
 Let's make an example with the Youtube addon (you have to install it from the add-on browser):
 
 - Click on "Add" to add a new item in the home menu. You can see a new item with Label set to "None", Action set to "Noop" and background and thumbnail set to "Default". This item is empty and will not produce anything in the home menu if you leave it like this.
@@ -23,6 +23,7 @@ Let's make an example with the Youtube addon (you have to install it from the ad
 
 That's all for a basic configuration.
 
+### Advanced Custom Item
 You can now customize the Youtube shortcut deeper. This is optional:
 
 - Return in the home menu editor and scroll the home menu to the youtube item you created before.
@@ -37,4 +38,3 @@ You can now customize the Youtube shortcut deeper. This is optional:
 - You should see at the top a progress dialog telling that Kodi is building the shortcuts.
 - Exit the Settings screen.
 - You have the firt item in the home menu called "My Videos on Youtube" with a customized icon and background and a submenu with one item. If you click on the submenu item, you will see your smart playlist.
-
