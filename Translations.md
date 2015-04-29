@@ -1,0 +1,2 @@
+### Transifex Translations
+[![Transifex](https://www.transifex.com/projects/p/xbmc-skins/resource/skin-blackglassnova/chart/image_png)](https://www.transifex.com/projects/p/xbmc-skins/resource/skin-blackglassnova/)
