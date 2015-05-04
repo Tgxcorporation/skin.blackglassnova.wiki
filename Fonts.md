@@ -9,6 +9,13 @@ It's the default font used by the skin.
     - Greek
     - Cyrillic
 
+#### Asap Regular / Bold
+It's a fixed width font.
+- Home Page: https://www.google.com/fonts/specimen/Asap
+- Licence: http://scripts.sil.org/OFL
+- Supported unicode ranges: 
+    - Latin
+
 #### DejaVuSans
 It supports a fairly number of character sets.
 - Home Page: http://dejavu-fonts.org/wiki/Main_Page
