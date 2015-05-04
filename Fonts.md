@@ -9,7 +9,7 @@ It's the default font used by the skin.
     - Greek
     - Cyrillic
 
-#### Asap Regular / Bold
+#### Asap
 It's a fixed width font.
 - Home Page: https://www.google.com/fonts/specimen/Asap
 - Licence: http://scripts.sil.org/OFL
