@@ -6,6 +6,7 @@ It's the default font used by the skin.
 - Licence: http://www.fontsquirrel.com/license/sansation
 - Supported unicode ranges: 
     - Latin
+    - Greek
     - Cyrillic
 
 #### DejaVuSans
