@@ -1,35 +1,37 @@
 ### Black Glass Nova Mode
 
 #### Horizontal Home:
-![](http://i.imgur.com/bNT9T4C.jpg)
-
-#### Home Shelf:
-![](http://i.imgur.com/FA8FxwZ.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot01.jpg)
 
 #### Vertical Home:
-![](http://i.imgur.com/16sigum.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot02.jpg)
 
 #### List View:
-![](http://i.imgur.com/SFqHT7g.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot03.jpg)
 
 #### Low List View:
-![](http://i.imgur.com/cmTgNrs.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot04.jpg)
 
 #### Fanart View:
-![](http://i.imgur.com/ToemEgn.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot05.jpg)
 
 #### Icons View:
-![](http://i.imgur.com/ReCQF8p.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot06.jpg)
 
 #### Card List View:
-![](http://i.imgur.com/OjzPBTP.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot07.jpg)
 
 #### Weather:
-![](http://i.imgur.com/fKdon0S.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot08.jpg)
 
 #### EPG:
-![](http://i.imgur.com/DzeXgwT.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot09.jpg)
 
 #### OSD:
-![](http://i.imgur.com/EzgCxIX.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot10.jpg)
 
+#### Horizontal Home Menu Editor:
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot14.jpg)
+
+#### Vertical Home Menu Editor:
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot16.jpg)
