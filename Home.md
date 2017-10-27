@@ -3,7 +3,7 @@ Ported from MediaPortal, Black Glass Nova is an easy to use and fanart oriented 
 
 ![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot01.jpg)
 
-![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot11.jpg)
+![](https://i.imgur.com/fswAmrp.jpg)
 
 &nbsp;
 ## Credits
