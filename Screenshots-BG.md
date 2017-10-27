@@ -9,7 +9,7 @@
 #### List View:
 ![](https://i.imgur.com/tpnjymh.jpg)
 
-#### Panel View:https://imgur.com/
+#### Panel View:
 ![](https://i.imgur.com/O5DOjuP.jpg)
 
 #### Icons View:
