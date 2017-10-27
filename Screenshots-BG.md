@@ -1,16 +1,16 @@
 ### Black Glass Mode
 
 #### Horizontal Home:
-![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot11.jpg)
+![](https://i.imgur.com/fswAmrp.jpg)
 
 #### Vertical Home:
 ![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot02.jpg)
 
 #### List View:
-![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot12.jpg)
+![](https://i.imgur.com/tpnjymh.jpg)
 
-#### Panel View:
-![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot13.jpg)
+#### Panel View:https://imgur.com/
+![](https://i.imgur.com/O5DOjuP.jpg)
 
 #### Icons View:
 ![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot06.jpg)
@@ -28,7 +28,7 @@
 ![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot10.jpg)
 
 #### Horizontal Home Menu Editor:
-![](https://imgur.com/zMIhtCL)
+![](https://i.imgur.com/zMIhtCL.jpg)
 
 #### Vertical Home Menu Editor:
-![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot16.jpg)
+![](https://i.imgur.com/O142W3a.jpg)
