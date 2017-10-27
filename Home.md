@@ -1,9 +1,9 @@
 # Black Glass Nova skin for Kodi
 Ported from MediaPortal, Black Glass Nova is an easy to use and fanart oriented skin designed for Full HD TV screens.
 
-![](http://i.imgur.com/bNT9T4C.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot01.jpg)
 
-![](http://i.imgur.com/NxPPyDE.jpg)
+![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot11.jpg)
 
 &nbsp;
 ## Credits
