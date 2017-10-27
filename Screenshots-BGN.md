@@ -31,7 +31,7 @@
 ![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot10.jpg)
 
 #### Horizontal Home Menu Editor:
-![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot14.jpg)
+![](https://i.imgur.com/XaVDUtA.jpg)
 
 #### Vertical Home Menu Editor:
-![](https://github.com/Tgxcorporation/skin.blackglassnova/raw/master/screenshots/screenshot16.jpg)
+![](https://i.imgur.com/O142W3a.jpg)
